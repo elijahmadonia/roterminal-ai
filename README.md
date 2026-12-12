@@ -21,9 +21,9 @@ Paste this into Claude Code, Codex or Cursor:
 Run npx roterminal. What Roblox games are trending right now?
 ```
 
-## New in 0.2.0
+## Get started
 
-- One line adds RoTerminal to every AI app on your computer: `npx -y roterminal setup`
+- Preview supported apps with `npx -y roterminal setup --dry-run`. Run `npx -y roterminal setup` to connect them.
 - In Claude and ChatGPT, a game, a list or players over time show as RoTerminal's own card in the chat.
 - Signed in, your AI can read your alerts, follow games and studios, and draft a post, listing or offer that you finish in RoTerminal.
 - Webhooks send your alerts to your own server or a Discord channel: Settings → Developer → Webhooks on roterminal.co.
@@ -33,7 +33,7 @@ Run npx roterminal. What Roblox games are trending right now?
 
 | Where | How |
 |---|---|
-| **Every AI app on your computer** | `npx -y roterminal setup` |
+| **Supported desktop apps** | `npx -y roterminal setup` |
 | **Claude Code** (plugin: skill + connector) | `/plugin marketplace add elijahmadonia/roterminal-ai` then `/plugin install roterminal@roterminal` |
 | **Claude** (web, desktop, phone) | Customize → Connectors → Add custom connector → `https://roterminal.co/mcp`, and pick "Sign in when needed" |
 | **Any coding agent** (skill) | `npx skills add elijahmadonia/roterminal-ai` |
@@ -46,7 +46,7 @@ Run npx roterminal. What Roblox games are trending right now?
 ## What's in here
 
 - `skills/roterminal/SKILL.md`: tells your agent when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command only when they aren't.
-- `.mcp.json`: the connector, `https://roterminal.co/mcp` (remote MCP, OAuth for your own games).
+- `.mcp.json`: the connector, `https://roterminal.co/mcp` (remote MCP, OAuth for personal tools and authorized game analytics).
 - `.claude-plugin/`: the Claude Code plugin and its marketplace.
 - `.cursor-plugin/`: the Cursor plugin.
 - `.antigravity-plugin/`, `mcp_config.json`: the Antigravity plugin.
@@ -54,18 +54,24 @@ Run npx roterminal. What Roblox games are trending right now?
 - `server.json`: the official MCP Registry listing.
 - `cli/`: the source of the `roterminal` command on npm.
 
-Every command, tool and reply format: [roterminal.co/agents.md](https://roterminal.co/agents.md)
+[Explore the commands, tools and reply formats](https://roterminal.co/agents.md)
 
-## What it sends
+## Access
 
-The connector and the skill talk only to roterminal.co. The skill can run the `roterminal` command from npm, which sends your question to roterminal.co and nothing else. RoTerminal never writes anything to Roblox, and never posts, lists or buys anything for you.
+The connector sends tool arguments to roterminal.co. Use read-only access for research. Check `access` for sign-in, write scope and remaining daily calls. Use `my_games` to confirm roles. Keep API keys out of prompts. Drafts stay pending until you review them in RoTerminal. Only share game code with your explicit approval.
 
-## Limits
+Public research works without an account. Authorized analytics for your own games are free. On other games, Free includes up to 30 days of player history and the latest update. See [current limits](https://roterminal.co/docs/rate-limits).
 
-Without an account an address gets 50 calls a day. Signing in (free, `npx roterminal login`) gives 100, and paid plans more (up to 5,000 a day per seat). Every answer links back to its page on roterminal.co.
+## Try it
+
+Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
+
+Run `npx -y roterminal --version` to check your client. With CLI 0.8.0, `npx -y roterminal tools --json` lists current tools and `npx -y roterminal access --json` checks your connection without using a daily call.
+
+[Download the CLI, JavaScript SDK and Python package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.1) or follow the [setup guide](https://roterminal.co/docs/agents).
 
 ## Privacy
 
-What RoTerminal keeps, including when an AI app is connected: [roterminal.co/privacy](https://roterminal.co/privacy)
+[See what RoTerminal keeps when an AI app is connected](https://roterminal.co/privacy).
 
 RoTerminal isn't affiliated with Roblox Corporation.

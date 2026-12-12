@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.roterminal/roterminal",
   "title": "RoTerminal",
-  "description": "Live data on every Roblox game: players now, history, rising games, charts, trends and studios.",
-  "version": "0.6.0",
+  "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
+  "version": "0.8.0",
   "websiteUrl": "https://roterminal.co",
   "icons": [
     {

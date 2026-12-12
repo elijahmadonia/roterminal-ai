@@ -1,6 +1,7 @@
 {
   "name": "roterminal",
-  "version": "0.1.1",
+  "version": "0.8.0",
+  "private": true,
   "description": "Live Roblox game data in your terminal and your AI agent: players now, rising games, trends, studios.",
   "type": "module",
   "bin": {
@@ -10,7 +11,7 @@
   "engines": {
     "node": ">=18"
   },
-  "homepage": "https://roterminal.co",
+  "homepage": "https://roterminal.co/docs/cli",
   "repository": "https://github.com/elijahmadonia/roterminal-ai",
   "license": "MIT",
   "keywords": [

@@ -13,23 +13,29 @@ Free to start, no account needed. Sign in to RoTerminal to bring in your own gam
 
 ## What's in this plugin
 
-- `.mcp.json`: RoTerminal's connector, `https://roterminal.co/mcp` (remote MCP; OAuth sign-in only when you ask about your own games).
+- `.mcp.json`: RoTerminal's connector, `https://roterminal.co/mcp` (remote MCP; OAuth for personal tools and authorized game analytics).
 - `skills/roterminal/SKILL.md`: tells Claude when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command from npm only when they aren't.
 - `skills/game-analytics/SKILL.md`: how to read a Roblox game's analytics events (funnels, economy, custom events).
 
-Every tool and reply format: [roterminal.co/agents.md](https://roterminal.co/agents.md)
+[Explore the tools and reply formats](https://roterminal.co/agents.md)
 
-## What it sends
+## Access
 
-The connector and the skills talk only to roterminal.co. The skill can run the `roterminal` command from npm, which sends your question to roterminal.co and nothing else. RoTerminal never writes anything to Roblox, never asks for your Roblox password, and never posts, lists or buys anything for you.
+The connector sends tool arguments to roterminal.co. Use read-only access for research. Check `access` for sign-in, write scope and remaining daily calls. Use `my_games` to confirm roles. Keep API keys out of prompts. Drafts stay pending until you review them in RoTerminal. Only share game code with your explicit approval.
 
-## Limits
+Public research works without an account. Authorized analytics for your own games are free. On other games, Free includes up to 30 days of player history and the latest update. See [current limits](https://roterminal.co/docs/rate-limits).
 
-Without an account an address gets 50 calls a day. Signing in (free) gives 100, and paid plans more. Every answer links back to its page on roterminal.co.
+## Try it
+
+Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
+
+Run `npx -y roterminal --version` to check your client. With CLI 0.8.0, `npx -y roterminal tools --json` lists current tools and `npx -y roterminal access --json` checks your connection without using a daily call.
+
+[Download the CLI, JavaScript SDK and Python package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.1) or follow the [setup guide](https://roterminal.co/docs/agents).
 
 ## Privacy
 
-What RoTerminal keeps, including when an AI app is connected: [roterminal.co/privacy](https://roterminal.co/privacy)
+[See what RoTerminal keeps when an AI app is connected](https://roterminal.co/privacy).
 
 Support: support@roterminal.co
 
