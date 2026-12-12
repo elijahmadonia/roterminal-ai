@@ -14,7 +14,7 @@ import { join, dirname } from 'node:path'
 import { spawn, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 
-const VERSION = '0.8.0'
+const VERSION = '0.8.1'
 const API = (process.env.ROTERMINAL_API || 'https://roterminal.co').replace(/\/$/, '')
 const SITE = 'roterminal.co'
 const env = process.env
@@ -257,7 +257,10 @@ function drawPlans(d) {
   out('\n' + c.dim(row('Plan', 'Month', 'Year', 'Calls/day', 'Games/day', 'Routines')))
   for (const p of d.plans) out(row(p.plan, p.price, p.price_year_usd == null ? '—' : (p.price.startsWith('From') ? 'From ' : '') + '$' + n(p.price_year_usd), n(p.ai_calls_a_day), n(p.history_games_a_day), n(p.active_routines)))
   out(`\n  ${c.dim('Games/day counts distinct games with history. Prices in USD. Yearly plans are paid up front.')}`)
-  out('  Contact RoTerminal for Studio or Business. Use --json for all benefits and plan links.')
+  const studio = d.plans.find(p => p.plan === 'Studio')
+  if (studio?.additional_seat_month_usd != null) out(`  Studio includes one user. Each extra seat is $${n(studio.additional_seat_month_usd)} monthly or $${n(studio.additional_seat_year_usd)} yearly.`)
+  if (studio?.yearly_link) out('  Review Studio on the web with upgrade --studios --cycle month or upgrade --studios --cycle year.')
+  out('  Contact RoTerminal for Business. Use --json for all benefits and plan links.')
   if (d.every_plan) out(`  ${d.every_plan}`)
 }
 
@@ -1291,7 +1294,7 @@ const CMDS = [
   { group: 'Your games', name: 'connect_game', use: 'connect_game', what: 'The link to connect your own games’ Roblox analytics', opts: [], eg: ['connect_game'] },
   // [ai-billing 11-26] Plans, and a link to pay (server/agent-billing.ts); neither counts as a call.
   { group: 'Your games', name: 'plans', use: 'plans', what: 'Compare monthly and yearly prices, research access and usage', opts: [], eg: ['plans'] },
-  { group: 'Your games', name: 'upgrade', use: 'upgrade', what: 'Open a plan link and confirm on roterminal.co', opts: [['--cycle <month|year>', 'Pro billing period. Yearly is paid in full.'], ['--price <usd>', 'Optional monthly rate for the selected cycle'], ['--studios', 'Contact us about Studio or Business']], eg: ['upgrade', 'upgrade --cycle year'] },
+  { group: 'Your games', name: 'upgrade', use: 'upgrade', what: 'Review Pro or Studio on roterminal.co, or contact us for Business', opts: [['--cycle <month|year>', 'Pro or Studio billing period. Yearly is paid in full.'], ['--price <usd>', 'Optional Pro monthly rate for the selected cycle'], ['--studios', 'Review Studio checkout on the web']], eg: ['upgrade', 'upgrade --cycle year', 'upgrade --studios --cycle year'] },
   { group: 'Your games', name: 'draft', use: 'draft --kind <kind>', what: 'Prepare a draft for review in RoTerminal. Only you can post, list or send it', opts: [['--kind post', 'Use --text and optionally --game'], ['--kind listing', 'Use --game and --price in whole USD, optionally --pitch'], ['--kind offer', 'Use --listing and --amount in whole USD, optionally --note']], eg: ['draft --kind post --text "The playtest starts tomorrow."'] },
   { group: 'Your games', name: 'draft_status', use: 'draft_status [<id>]', what: 'Check a draft or see your 10 latest drafts', opts: [['--id <id>', 'Draft ID from the review step']], eg: ['draft_status', 'draft_status --id abc123def456'] },
   { group: 'Tools', name: 'tools', use: 'tools [<name>]', what: 'Discover live tools, permissions and input schemas without running a tool', opts: [], eg: ['tools', 'tools market_scan --json'] },

@@ -13,27 +13,27 @@ Ask things like:
 
 Free to start, no account needed.
 
-## The fastest way
+## Connect your assistant
 
-Paste this into Claude Code, Codex or Cursor:
+Add `https://roterminal.co/mcp` as a remote MCP server. Public research works without signing in. Try asking “Which Roblox games gained the most players in the past 24 hours? Show the numbers and link to each game.”
 
+## Try the CLI
+
+With Node.js 18 or later, run the current CLI directly from RoTerminal. These commands check your access, inspect a tool and preview setup. They leave your assistant settings unchanged.
+
+```sh
+npx --yes https://roterminal.co/roterminal.tgz access --json
+npx --yes https://roterminal.co/roterminal.tgz tools game_build --json
+npx --yes https://roterminal.co/roterminal.tgz setup --dry-run
 ```
-Run npx roterminal. What Roblox games are trending right now?
-```
 
-## Get started
-
-- Preview supported apps with `npx -y roterminal setup --dry-run`. Run `npx -y roterminal setup` to connect them.
-- In Claude and ChatGPT, a game, a list or players over time show as RoTerminal's own card in the chat.
-- Signed in, your AI can read your alerts, follow games and studios, and draft a post, listing or offer that you finish in RoTerminal.
-- Webhooks send your alerts to your own server or a Discord channel: Settings → Developer → Webhooks on roterminal.co.
-- Plugins for Cursor and Antigravity.
+Review the preview before running `npx --yes https://roterminal.co/roterminal.tgz setup`. Setup can update your detected apps, install skills and start sign-in.
 
 ## Install it
 
 | Where | How |
 |---|---|
-| **Supported desktop apps** | `npx -y roterminal setup` |
+| **Supported desktop apps** | [Preview setup](#try-the-cli) before connecting |
 | **Claude Code** (plugin: skill + connector) | `/plugin marketplace add elijahmadonia/roterminal-ai` then `/plugin install roterminal@roterminal` |
 | **Claude** (web, desktop, phone) | Customize → Connectors → Add custom connector → `https://roterminal.co/mcp`, and pick "Sign in when needed" |
 | **Any coding agent** (skill) | `npx skills add elijahmadonia/roterminal-ai` |
@@ -41,7 +41,7 @@ Run npx roterminal. What Roblox games are trending right now?
 | **Codex** | `codex mcp add roterminal --url https://roterminal.co/mcp` |
 | **Cursor** | [Add to Cursor](https://roterminal.co/add-to-cursor) |
 | **Gemini CLI** | `gemini extensions install https://github.com/elijahmadonia/roterminal-ai` |
-| **Your terminal** | `npx roterminal "grow a garden"` |
+| **Your terminal** | `npx --yes https://roterminal.co/roterminal.tgz game "Grow a Garden"` |
 
 ## What's in here
 
@@ -52,7 +52,7 @@ Run npx roterminal. What Roblox games are trending right now?
 - `.antigravity-plugin/`, `mcp_config.json`: the Antigravity plugin.
 - `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension.
 - `server.json`: the official MCP Registry listing.
-- `cli/`: the source of the `roterminal` command on npm.
+- `cli/`: the CLI source. The [release package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2) also includes the JavaScript SDK and TypeScript declarations.
 
 [Explore the commands, tools and reply formats](https://roterminal.co/agents.md)
 
@@ -66,9 +66,9 @@ Public research works without an account. Authorized analytics for your own game
 
 Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
 
-Run `npx -y roterminal --version` to check your client. With CLI 0.8.0, `npx -y roterminal tools --json` lists current tools and `npx -y roterminal access --json` checks your connection without using a daily call.
+Check the current CLI with `npx --yes https://roterminal.co/roterminal.tgz --version`. To use a specific version, [download CLI and JavaScript 0.8.1 or Python 0.5.0](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2). The release includes installation commands and SHA-256 checksums.
 
-[Download the CLI, JavaScript SDK and Python package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.1) or follow the [setup guide](https://roterminal.co/docs/agents).
+[Read the connection guide](https://roterminal.co/docs/agents).
 
 ## Privacy
 

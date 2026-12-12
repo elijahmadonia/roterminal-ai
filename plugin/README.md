@@ -14,7 +14,7 @@ Free to start, no account needed. Sign in to RoTerminal to bring in your own gam
 ## What's in this plugin
 
 - `.mcp.json`: RoTerminal's connector, `https://roterminal.co/mcp` (remote MCP; OAuth for personal tools and authorized game analytics).
-- `skills/roterminal/SKILL.md`: tells Claude when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command from npm only when they aren't.
+- `skills/roterminal/SKILL.md`: tells Claude when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command only when they aren't.
 - `skills/game-analytics/SKILL.md`: how to read a Roblox game's analytics events (funnels, economy, custom events).
 
 [Explore the tools and reply formats](https://roterminal.co/agents.md)
@@ -29,9 +29,9 @@ Public research works without an account. Authorized analytics for your own game
 
 Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
 
-Run `npx -y roterminal --version` to check your client. With CLI 0.8.0, `npx -y roterminal tools --json` lists current tools and `npx -y roterminal access --json` checks your connection without using a daily call.
+Check the current CLI with `npx --yes https://roterminal.co/roterminal.tgz --version`. To use a specific version, [download CLI and JavaScript 0.8.1 or Python 0.5.0](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2). The release includes installation commands and SHA-256 checksums.
 
-[Download the CLI, JavaScript SDK and Python package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.1) or follow the [setup guide](https://roterminal.co/docs/agents).
+[Read the connection guide](https://roterminal.co/docs/agents).
 
 ## Privacy
 

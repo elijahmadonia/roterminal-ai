@@ -1,6 +1,6 @@
 {
   "name": "roterminal",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "description": "Live Roblox game data in your terminal and your AI agent: players now, rising games, trends, studios.",
   "type": "module",
