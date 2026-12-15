@@ -13,30 +13,20 @@ Free to start, no account needed. Sign in to RoTerminal to bring in your own gam
 
 ## What's in this plugin
 
-- `.mcp.json`: RoTerminal's connector, `https://roterminal.co/mcp` (remote MCP; OAuth for personal tools and authorized game analytics).
-- `skills/roterminal/SKILL.md`: tells Claude when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command only when they aren't.
-- `skills/game-analytics/SKILL.md`: how to read a Roblox game's analytics events (funnels, economy, custom events).
-
-[Explore the tools and reply formats](https://roterminal.co/agents.md)
+- `.mcp.json`: RoTerminal's remote MCP connector at `https://roterminal.co/mcp` (OAuth 2.1 for personal tools and authorized game analytics).
+- `skills/roterminal/SKILL.md`: guides Claude on choosing the right RoTerminal connector tool and citing sources cleanly.
+- `skills/game-analytics/SKILL.md`: how to add Roblox's own `AnalyticsService` events (funnels, economy, custom events) so you can inspect player behavior.
 
 ## Access
 
 The connector sends tool arguments to roterminal.co. Use read-only access for research. Check `access` for sign-in, write scope and remaining daily calls. Use `my_games` to confirm roles. Keep API keys out of prompts. Drafts stay pending until you review them in RoTerminal. Only share game code with your explicit approval.
 
-Public research works without an account. Authorized analytics for your own games are free. On other games, Free includes up to 30 days of player history and the latest update. See [current limits](https://roterminal.co/docs/rate-limits).
+Public research works without an account. Authorized analytics for your own games are free. Free includes full player history and 7 days of updates. Visible active listings include full public research. See [current limits](https://roterminal.co/docs/rate-limits).
 
-## Try it
+## Privacy & Support
 
-Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
-
-Check the current CLI with `npx --yes https://roterminal.co/roterminal.tgz --version`. To use a specific version, [download CLI and JavaScript 0.8.1 or Python 0.5.0](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2). The release includes installation commands and SHA-256 checksums.
-
-[Read the connection guide](https://roterminal.co/docs/agents).
-
-## Privacy
-
-[See what RoTerminal keeps when an AI app is connected](https://roterminal.co/privacy).
-
-Support: support@roterminal.co
+- Privacy policy: [roterminal.co/privacy](https://roterminal.co/privacy)
+- Help & setup docs: [roterminal.co/help/claude-and-chatgpt](https://roterminal.co/help/claude-and-chatgpt)
+- Support: support@roterminal.co
 
 RoTerminal isn't affiliated with Roblox Corporation.

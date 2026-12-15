@@ -1,14 +1,14 @@
 {
   "name": "roterminal",
   "displayName": "RoTerminal",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
   "author": {
     "name": "RoTerminal",
     "email": "support@roterminal.co",
     "url": "https://roterminal.co"
   },
-  "homepage": "https://roterminal.co/agents.md",
+  "homepage": "https://roterminal.co",
   "repository": "https://github.com/elijahmadonia/roterminal-ai",
   "license": "MIT",
   "keywords": [
@@ -19,7 +19,7 @@
     "mcp"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://roterminal.co/agents.md",
+  "documentationUrl": "https://roterminal.co/help/claude-and-chatgpt",
   "supportUrl": "https://github.com/elijahmadonia/roterminal-ai/issues",
   "privacyPolicyUrl": "https://roterminal.co/privacy",
   "termsOfServiceUrl": "https://roterminal.co/terms"
