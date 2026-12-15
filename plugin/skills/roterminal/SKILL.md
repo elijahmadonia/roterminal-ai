@@ -5,7 +5,7 @@ description: Research Roblox games with RoTerminal. Find player counts, update p
 
 # RoTerminal
 
-Use the bundled RoTerminal MCP connector tools directly. Check the tools your client lists and start with the smallest read that answers the question. Resolve ambiguous names with `search` and confirm the creator or universe ID before comparing results.
+Use the bundled RoTerminal connector tools directly. Check the tools available and start with the smallest read that answers the question. Resolve ambiguous names with `search` and confirm the creator or universe ID before comparing results.
 
 ## Choose a starting point
 
@@ -18,8 +18,8 @@ Use the bundled RoTerminal MCP connector tools directly. Check the tools your cl
 ## Respect access and intent
 
 - Use read-only access for research. Respect account restrictions and use only the permissions the user granted. A missing tool never authorizes a private read or a write.
-- Get explicit user approval before making changes to saved cards, follows, routines or settings.
+- Get explicit user approval before making changes to saved cards, follows or routines.
 - Use `draft` only to prepare a requested item for review, and check `draft_status` before reporting its outcome. A draft always requires the user's approval in RoTerminal.
-- Never request or print an API key, token, password or private key.
+- Never ask for or display sign-in secrets.
 - Respect `retry_after` on throttled reads, and check current state before retrying a change.
 - For plan changes, confirm the intended tier and billing period and let the user complete any purchase directly on RoTerminal.
