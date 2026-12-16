@@ -1,7 +1,7 @@
 {
   "name": "roterminal",
   "displayName": "RoTerminal",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
   "author": {
     "name": "RoTerminal",
@@ -19,9 +19,5 @@
     "creator-rewards",
     "marketplace",
     "mcp"
-  ],
-  "documentationUrl": "https://roterminal.co/help/claude-and-chatgpt",
-  "supportUrl": "https://roterminal.co/help",
-  "privacyPolicyUrl": "https://roterminal.co/privacy",
-  "termsOfServiceUrl": "https://roterminal.co/terms"
+  ]
 }
