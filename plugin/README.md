@@ -1,32 +1,40 @@
-# RoTerminal for Claude
+# RoTerminal
 
-Live data on every Roblox game, inside Claude. Players right now, each game's history, the games climbing fastest, Roblox's charts in 60 countries, what developers are making, genres and studios. From [roterminal.co](https://roterminal.co).
+Everything you need to research Roblox games and run your studio, right inside Claude. Live player counts, multi-stream earnings, Creator Rewards, charts in 60+ countries, Marketplace listings, and your own connected Roblox analytics — from [roterminal.co](https://roterminal.co).
 
-Ask things like:
+## What you can do
 
-- What Roblox games are trending right now?
-- What Roblox game should I build next?
-- How is Grow a Garden doing, and who are its rivals?
-- Is horror taking off?
+- **Track any game live** — current players, historical CCU, update impact, and country or device charts across 60+ regions.
+- **See full multi-stream earnings** — estimated in-game store sales, 3rd-party commissions, ads, subscriptions, private servers, paid access, and Daily Engagement Creator Rewards.
+- **Spot breakouts & research niches** — rising games, genre trends, side-by-side competitor comparisons, and build briefs.
+- **Explore Marketplace & studios** — active listings, Transfer Dossiers, developer profiles, and Avatar & UGC Stores.
+- **Read your own studio analytics for free** — connect your games through Roblox's own authorization screen to inspect real retention, revenue, and in-game funnel metrics.
 
-Free to start, no account needed. Sign in to RoTerminal to bring in your own games: once you connect them on Roblox's own screen, Claude can read their numbers from Roblox's analytics.
+## Try asking
+
+- Which Roblox games gained the most players in the past 24 hours?
+- Break down Blox Fruits vs. Brookhaven — players, revenue streams, and recent updates.
+- What niches are rising right now, and what should I build next?
+- How did my game's latest update perform on retention and revenue?
 
 ## What's included
 
-- **RoTerminal connector:** connects to RoTerminal's remote data service (`https://roterminal.co/mcp`) with OAuth sign-in for personal tools and authorized game analytics.
-- **RoTerminal research skill:** guides Claude on choosing the right RoTerminal tool and citing links and time ranges clearly.
-- **Roblox game analytics skill:** shows how to instrument Roblox's own `AnalyticsService` events (funnels, economy, custom events) so you can inspect player behavior.
+- **RoTerminal connector:** remote MCP server at `https://roterminal.co/mcp` with automatic OAuth sign-in for personal tools and authorized studio analytics.
+- **RoTerminal research skill:** guides Claude to pick the right RoTerminal tool, label estimates clearly, and cite live links and time ranges.
+- **Roblox game analytics skill:** helps you instrument Roblox's `AnalyticsService` events (onboarding funnels, economy flows, custom events) to see what players do inside your game.
 
-## Access
+## Access and limits
 
-The connector sends tool arguments to roterminal.co. Use read-only access for research. Check `access` for sign-in status, write scope and remaining daily calls. Use `my_games` to confirm roles. Drafts stay pending until you review them in RoTerminal. Only share game code with your explicit approval.
+Public research works immediately with no account required (50 calls/day). Sign in to RoTerminal for 500 calls/day on Free, higher daily limits on Pro, Studio, and Business, and **unlimited connected games with free first-party analytics** for your own experiences.
 
-Public research works without an account. Authorized analytics for your own games are free. Free includes full player history and 7 days of updates. Visible active listings include full public research. See [current limits](https://roterminal.co/docs/rate-limits).
+Use read-only access for research. Check `access` for sign-in status, permissions, and remaining daily calls, and `my_games` to confirm your studio roles. Drafts stay pending until you approve them in RoTerminal.
 
 ## Privacy and support
 
+- Website: [roterminal.co](https://roterminal.co)
+- Setup & help guide: [roterminal.co/help/claude-and-chatgpt](https://roterminal.co/help/claude-and-chatgpt)
 - Privacy policy: [roterminal.co/privacy](https://roterminal.co/privacy)
-- Help and setup guide: [roterminal.co/help/claude-and-chatgpt](https://roterminal.co/help/claude-and-chatgpt)
+- Terms of service: [roterminal.co/terms](https://roterminal.co/terms)
 - Support: support@roterminal.co
 
 RoTerminal isn't affiliated with Roblox Corporation.

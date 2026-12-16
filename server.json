@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.roterminal/roterminal",
   "title": "RoTerminal",
-  "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
+  "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
   "version": "0.8.0",
   "websiteUrl": "https://roterminal.co",
   "icons": [

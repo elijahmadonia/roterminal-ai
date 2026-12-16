@@ -4,17 +4,19 @@
     "name": "RoTerminal",
     "url": "https://roterminal.co"
   },
-  "description": "RoTerminal for Claude Code: live data on every Roblox game.",
+  "description": "RoTerminal for Claude: live Roblox player counts, multi-stream earnings, charts, Marketplace & studio analytics.",
   "plugins": [
     {
       "name": "roterminal",
       "source": "./",
-      "description": "Live data on every Roblox game: players now, history, rising games, charts, trends and studios.",
+      "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
       "category": "data",
       "tags": [
         "roblox",
-        "analytics",
-        "game-data"
+        "game-analytics",
+        "charts",
+        "earnings",
+        "marketplace"
       ]
     }
   ]

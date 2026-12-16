@@ -1,20 +1,28 @@
 {
   "name": "roterminal",
   "displayName": "RoTerminal",
-  "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
-  "version": "0.2.2",
+  "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
+  "version": "0.2.5",
   "logo": "./icon.png",
   "author": {
     "name": "Pixel Board Services Inc.",
     "email": "support@roterminal.co"
   },
   "suggestedPrompts": [
-    "What Roblox games are trending right now?",
-    "How is Grow a Garden doing, and who are its rivals?",
-    "How did my game's last update do?"
+    "Which Roblox games gained the most players in the past 24 hours?",
+    "Break down Blox Fruits vs. Brookhaven — players, revenue streams, and recent updates.",
+    "How did my game's latest update perform on retention and revenue?"
   ],
   "homepage": "https://roterminal.co",
   "repository": "https://github.com/elijahmadonia/roterminal-ai",
   "license": "MIT",
-  "keywords": ["roblox", "game-analytics", "game-data", "charts", "trends", "mcp"]
+  "keywords": [
+    "roblox",
+    "game-analytics",
+    "charts",
+    "earnings",
+    "creator-rewards",
+    "marketplace",
+    "mcp"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "roterminal",
-  "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
-  "version": "0.2.2",
+  "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
+  "version": "0.2.5",
   "author": {
     "name": "Pixel Board Services Inc.",
     "email": "support@roterminal.co"
@@ -10,7 +10,15 @@
   "homepage": "https://roterminal.co",
   "repository": "https://github.com/elijahmadonia/roterminal-ai",
   "license": "MIT",
-  "keywords": ["roblox", "game-analytics", "game-data", "charts", "trends", "mcp"],
+  "keywords": [
+    "roblox",
+    "game-analytics",
+    "charts",
+    "earnings",
+    "creator-rewards",
+    "marketplace",
+    "mcp"
+  ],
   "mcpServers": {
     "roterminal": {
       "url": "https://roterminal.co/mcp"

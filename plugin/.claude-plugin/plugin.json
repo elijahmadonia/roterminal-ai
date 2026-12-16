@@ -1,8 +1,8 @@
 {
   "name": "roterminal",
   "displayName": "RoTerminal",
-  "version": "0.2.4",
-  "description": "Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.",
+  "version": "0.2.5",
+  "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
   "author": {
     "name": "RoTerminal",
     "email": "support@roterminal.co",
@@ -13,14 +13,16 @@
   "license": "MIT",
   "keywords": [
     "roblox",
-    "game-data",
-    "analytics",
-    "trends",
+    "game-analytics",
+    "charts",
+    "earnings",
+    "creator-rewards",
+    "marketplace",
     "mcp"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://roterminal.co/help/claude-and-chatgpt",
-  "supportUrl": "https://github.com/elijahmadonia/roterminal-ai/issues",
+  "supportUrl": "https://roterminal.co/help",
   "privacyPolicyUrl": "https://roterminal.co/privacy",
   "termsOfServiceUrl": "https://roterminal.co/terms"
 }

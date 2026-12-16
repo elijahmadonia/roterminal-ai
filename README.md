@@ -2,76 +2,59 @@
 
 # RoTerminal for AI
 
-Live data on every Roblox game, inside your AI. Players right now, each game's history, the games climbing fastest, Roblox's charts, what developers are making, genres and studios. From [roterminal.co](https://roterminal.co).
+Everything you need to build, grow, and run a business on Roblox — right inside your AI. Live player counts, multi-stream earnings, Creator Rewards, charts in 60+ countries, trends, Marketplace listings, Avatar & UGC Stores, and your own connected Roblox studio analytics. From [roterminal.co](https://roterminal.co).
 
-Ask things like:
+## Connect in one click
 
-- What Roblox games are trending right now?
-- What Roblox game should I build next?
-- How is Grow a Garden doing, and who are its rivals?
-- Is horror taking off?
-
-Free to start, no account needed.
-
-## Connect your assistant
-
-Add `https://roterminal.co/mcp` as a remote MCP server. Public research works without signing in. Try asking “Which Roblox games gained the most players in the past 24 hours? Show the numbers and link to each game.”
-
-## Try the CLI
-
-With Node.js 18 or later, run the current CLI directly from RoTerminal. These commands check your access, inspect a tool and preview setup. They leave your assistant settings unchanged.
-
-```sh
-npx --yes https://roterminal.co/roterminal.tgz access --json
-npx --yes https://roterminal.co/roterminal.tgz tools game_build --json
-npx --yes https://roterminal.co/roterminal.tgz setup --dry-run
-```
-
-Review the preview before running `npx --yes https://roterminal.co/roterminal.tgz setup`. Setup can update your detected apps, install skills and start sign-in.
-
-## Install it
-
-| Where | How |
+| App | Connect |
 |---|---|
-| **Supported desktop apps** | [Preview setup](#try-the-cli) before connecting |
-| **Claude Code** (plugin: skill + connector) | `/plugin marketplace add elijahmadonia/roterminal-ai` then `/plugin install roterminal@roterminal` |
-| **Claude** (web, desktop, phone) | Customize → Connectors → Add custom connector → `https://roterminal.co/mcp`, and pick "Sign in when needed" |
-| **Any coding agent** (skill) | `npx skills add elijahmadonia/roterminal-ai` |
-| **Claude Code** (connector only) | `claude mcp add --transport http roterminal https://roterminal.co/mcp` |
+| **Claude** (web, desktop, Cowork & Claude Code) | [Add to Claude](https://claude.ai/plugins/id/d051d078-67ec-423d-812a-494461d5bc2a%40anthropic-plugin-directory) |
+| **Cursor** | [Install in Cursor](https://roterminal.co/add-to-cursor) |
+| **ChatGPT & Grok** | Add remote MCP server `https://roterminal.co/mcp` |
+| **VS Code** | [Install in VS Code](https://roterminal.co/settings/developer) |
+| **Claude Code** (CLI) | `claude mcp add --transport http roterminal https://roterminal.co/mcp` |
 | **Codex** | `codex mcp add roterminal --url https://roterminal.co/mcp` |
-| **Cursor** | [Add to Cursor](https://roterminal.co/add-to-cursor) |
 | **Gemini CLI** | `gemini extensions install https://github.com/elijahmadonia/roterminal-ai` |
-| **Your terminal** | `npx --yes https://roterminal.co/roterminal.tgz game "Grow a Garden"` |
+| **Any coding agent** (skills) | `npx skills add elijahmadonia/roterminal-ai` |
 
-## What's in here
+## What you can do
 
-- `skills/roterminal/SKILL.md`: tells your agent when and how to use RoTerminal. It uses the connector's tools when they're there, and the `roterminal` command only when they aren't.
-- `.mcp.json`: the connector, `https://roterminal.co/mcp` (remote MCP, OAuth for personal tools and authorized game analytics).
-- `.claude-plugin/`: the Claude Code plugin and its marketplace.
-- `.cursor-plugin/`: the Cursor plugin.
-- `.antigravity-plugin/`, `mcp_config.json`: the Antigravity plugin.
-- `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension.
-- `server.json`: the official MCP Registry listing.
-- `cli/`: the CLI source. The [release package](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2) also includes the JavaScript SDK and TypeScript declarations.
+- **Track any game live** — current players, historical CCU, update impact, and country/device charts across 60+ regions.
+- **See full multi-stream earnings** — estimated in-game store sales, 3rd-party commissions, ads, subscriptions, private servers, paid access, and Daily Engagement Creator Rewards.
+- **Spot breakouts & research niches** — rising games, genre trends, side-by-side competitor comparisons, and build briefs.
+- **Explore Marketplace & studios** — active listings, Transfer Dossiers, developer profiles, and Avatar & UGC Stores.
+- **Read your own studio analytics for free** — connect your games on Roblox's own authorization screen to inspect real retention, revenue, and in-game funnel metrics.
 
-[Explore the commands, tools and reply formats](https://roterminal.co/agents.md)
+## Try asking
 
-## Access
+- Which Roblox games gained the most players in the past 24 hours?
+- Break down Blox Fruits vs. Brookhaven — players, revenue streams, and recent updates.
+- What niches are rising right now, and what should I build next?
+- How did my game's latest update perform on retention and revenue?
 
-The connector sends tool arguments to roterminal.co. Use read-only access for research. Check `access` for sign-in, write scope and remaining daily calls. Use `my_games` to confirm roles. Keep API keys out of prompts. Drafts stay pending until you review them in RoTerminal. Only share game code with your explicit approval.
+## Access and limits
 
-Public research works without an account. Authorized analytics for your own games are free. On other games, Free includes up to 30 days of player history and the latest update. See [current limits](https://roterminal.co/docs/rate-limits).
+Public research works immediately with no account required (**50 calls/day**). Sign in to RoTerminal for **500 calls/day** on Free, **2,000/day** on Pro, **5,000/day** on Studio, and **20,000/day** on Business — plus **unlimited connected games and free first-party analytics** for your own experiences.
 
-## Try it
+See [roterminal.co/help/claude-and-chatgpt](https://roterminal.co/help/claude-and-chatgpt) for the full guide and [roterminal.co/agents.md](https://roterminal.co/agents.md) for the tool reference.
 
-Ask for a comparison with a specific time range, a chart breakdown by country or a first playtest for an original game idea. Pass a full RoTerminal build link to keep its selected parts and project.
+## What's in this repository
 
-Check the current CLI with `npx --yes https://roterminal.co/roterminal.tgz --version`. To use a specific version, [download CLI and JavaScript 0.8.1 or Python 0.5.0](https://github.com/elijahmadonia/roterminal-ai/releases/tag/v0.2.2). The release includes installation commands and SHA-256 checksums.
+- `plugin/`: Claude Directory plugin bundle (manifest, remote MCP connector, and public skills).
+- `.mcp.json`: remote MCP connector (`https://roterminal.co/mcp`, OAuth for personal tools and authorized analytics).
+- `.claude-plugin/`: Claude Code plugin & marketplace manifest.
+- `.cursor-plugin/`: Cursor Marketplace plugin manifest.
+- `gemini-extension.json`, `GEMINI.md`: Gemini CLI extension.
+- `server.json`: Official MCP Registry listing (`co.roterminal/roterminal`).
+- `skills/`: Roblox game research, analytics instrumentation, and studio workflow skills.
+- `cli/`: RoTerminal CLI source.
 
-[Read the connection guide](https://roterminal.co/docs/agents).
+## Privacy and support
 
-## Privacy
-
-[See what RoTerminal keeps when an AI app is connected](https://roterminal.co/privacy).
+- Website: [roterminal.co](https://roterminal.co)
+- Help & setup: [roterminal.co/help/claude-and-chatgpt](https://roterminal.co/help/claude-and-chatgpt)
+- Privacy policy: [roterminal.co/privacy](https://roterminal.co/privacy)
+- Terms of service: [roterminal.co/terms](https://roterminal.co/terms)
+- Support: support@roterminal.co
 
 RoTerminal isn't affiliated with Roblox Corporation.
